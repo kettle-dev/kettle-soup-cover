@@ -21,8 +21,17 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        76,
-        169
+        95,
+        188
+      ]
+    }
+  ],
+  "- code and tests (1)\n- dependencies (2)": [
+    {
+      "file": "CHANGELOG.md",
+      "lines": [
+        30,
+        56
       ]
     }
   ],
@@ -30,8 +39,8 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        77,
-        153
+        96,
+        172
       ]
     }
   ],
@@ -39,8 +48,8 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        199,
-        218
+        218,
+        237
       ]
     }
   ],
@@ -48,9 +57,10 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        30,
-        101,
-        135
+        31,
+        57,
+        120,
+        154
       ]
     }
   ],
@@ -58,8 +68,8 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        102,
-        172
+        121,
+        191
       ]
     }
   ],
