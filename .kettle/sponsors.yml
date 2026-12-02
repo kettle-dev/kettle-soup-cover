@@ -9,7 +9,7 @@ sponsors:
   target_href: https://github.com
   since: '2026-12-01'
   description: Copilot Max
-  kind: compute
+  kind: services
 - name: HealthSherpa
   target_href: https://healthsherpa.com
   description: GitHub Sponsors
