@@ -22,21 +22,30 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/prepare: updated 11 project files since the last release:
+- [kc] kettle-jem/template: updated 24 project files since the last release:
+  - code and tests (1)
   - configuration (1)
   - dependencies (8)
-  - other (2)
-
-- [kc] kettle-jem/template: updated 9 project files since the last release:
-  - code and tests (1)
-  - dependencies (2)
-  - documentation (1)
-  - other (1)
+  - documentation (3)
+  - other (7)
   - workflows (4)
+
+- kettle-jem-template-20261203-002 - Updated `CODE_OF_CONDUCT.md` and README
+  badges from Contributor Covenant 2.1 to Contributor Covenant 3.0.
+- kettle-jem-template-20261203-004 - Development Gemfiles now pass
+  `relative_paths: true` to `nomono` (`>= 1.1.20`) so sibling `Gemfile.lock`
+  PATH remotes stay relative and checkout-independent.
+- kettle-jem-template-20261203-006 - Trimmed generated `AGENTS.md` to ~4k
+  characters by removing duplicate sections, a hardcoded local path, and
+  IDE-specific tool names.
 
 ### Deprecated
 
 ### Removed
+
+- kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
+  and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
+  Vulnerability Reporting.
 
 ### Fixed
 

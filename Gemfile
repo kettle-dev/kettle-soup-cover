@@ -18,7 +18,7 @@ git_source(:gitlab) { |repo_name| "https://gitlab.com/#{repo_name}" }
 # Include dependencies from kettle-soup-cover.gemspec
 gemspec
 
-gem "kettle-family", "~> 1.3", ">= 1.3.57"
+gem "kettle-family", "~> 1.3", ">= 1.3.59"
 
 # Local workspace dependency wiring for *_local.gemfile overrides
 gem "nomono", "~> 1.1", ">= 1.1.20", require: false # ruby >= 3.2.0
@@ -90,7 +90,8 @@ if direct_sibling_gems.any? &&
       requirements: {"kettle-wash" => ["~> 0.1", ">= 0.1.14"]},
       prefix: "KETTLE_DEV",
       path_env: "KETTLE_DEV_DEV",
-      root: ["src", "my", "kettle-dev"]
+      root: ["src", "my", "kettle-dev"],
+      relative_paths: true
     )
   ensure
     if direct_sibling_templating && !direct_sibling_local
