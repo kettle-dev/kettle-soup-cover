@@ -20,15 +20,20 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+- kettle-jem-template-20261025-001 - Duel performance regression guards: the
+  Perf workflow compares each pull request, each push to main, and, on a
+  schedule, the last release, and `rake duel` compares local changes, with
+  the benchmarks in `duel/`.
+
 ### Changed
 
-- [kc] kettle-jem/template: updated 26 project files since the last release:
+- [kc] kettle-jem/template: updated 33 project files since the last release:
   - code and tests (1)
   - configuration (1)
-  - dependencies (8)
+  - dependencies (11)
   - documentation (3)
-  - other (7)
-  - workflows (6)
+  - other (9)
+  - workflows (8)
 
 - kettle-jem-template-20261203-002 - Updated `CODE_OF_CONDUCT.md` and README
   badges from Contributor Covenant 2.1 to Contributor Covenant 3.0.

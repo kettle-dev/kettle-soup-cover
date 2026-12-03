@@ -134,8 +134,11 @@ GEM
       dry-inflector (~> 1.0)
       dry-logic (~> 1.4)
       zeitwerk (~> 2.6)
+    duel (0.3.2)
+      fiddle (~> 1.1)
     emoji_regex (15.0.0)
     erb (6.0.7)
+    fiddle (1.1.8)
     gem_bench (2.0.6)
       bundler (>= 1.14)
       version_gem (~> 1.1, >= 1.1.17)
@@ -489,6 +492,7 @@ GEM
     simplecov_lcov_formatter (0.9.0)
       simplecov (>= 0.18)
     sorbet-runtime (0.6.13739)
+    stackprof (0.2.28)
     standard (1.57.0)
       language_server-protocol (~> 3.17.0.2)
       lint_roller (~> 1.0)
@@ -626,6 +630,7 @@ DEPENDENCIES
   bundler-audit (~> 0.9.3)
   cgi (~> 0.5)
   debug (>= 1.11.1)
+  duel (~> 0.3, >= 0.3.2)
   erb (~> 6.0, >= 6.0.7)
   gem_bench (~> 2.0, >= 2.0.6)
   gitmoji-regex (~> 2.0, >= 2.0.17)
@@ -652,6 +657,7 @@ DEPENDENCIES
   rubocop-packaging!
   rubocop-ruby3_2 (~> 3.0, >= 3.0.8)
   ruby-progressbar (~> 1.13)
+  stackprof (~> 0.2, >= 0.2.28)
   standard (~> 1.57, >= 1.57.0)
   stone_checksums (~> 1.0, >= 1.0.11)
   stringio (>= 3.2.0)
@@ -708,8 +714,10 @@ CHECKSUMS
   dry-logic (1.6.1) sha256=3cea14d2108b62f1a99d20b993dff3a5c365136a3995202fd33d9a163baedd31
   dry-schema (1.17.0) sha256=404b448f4266998795b88edcd9f5dc51af798d8b3831cc6f60da5a1af8d5faa1
   dry-types (1.9.2) sha256=c52d3d6bdb0269fc299c44a7d9d5fcd736a63b393e2459b38728d9736b7df164
+  duel (0.3.2) sha256=109220bd29984eb77ed15036698b2edd080c6407198cf97ee495332ccdf05d6b
   emoji_regex (15.0.0) sha256=a508b2c0bee561169564e0aec96085020c900520d335e5533fd8e78e59493829
   erb (6.0.7) sha256=c5ca6dc25b0ef974a44dc8f59fe847577122483b1968a38dec305c60bf91ee92
+  fiddle (1.1.8) sha256=7fa8ee3627271497f3add5503acdbc3f40b32f610fc1cf49634f083ef3f32eee
   gem_bench (2.0.6) sha256=d55646e90506bea72759c64690c85665c06408314daa7ebdc81cadf5ba007f3a
   geom2d (0.4.1) sha256=ea0998ea90c4f2752e24fe13d85a4f89bee689d151316140ebcc6369bf634ed9
   gitmoji-regex (2.0.17) sha256=b5613403eeeed0c01310cefb0c8b0eb196623800468942ecfc3ef33715b67c89
@@ -818,6 +826,7 @@ CHECKSUMS
   simplecov-rcov (0.3.7) sha256=372f50bf6df6b6350b7d0c840f2f8bdabe021861a43c26877b747c9ac96139fc
   simplecov_lcov_formatter (0.9.0) sha256=4c1839bb31dcf7a8f7a6474c94ed228aa03b994e9dd5e1965e58b4121b049bed
   sorbet-runtime (0.6.13739) sha256=c64283abe2d43dee22576369f3709ab7dbdced29cf892724a07dd9ed2c980b2b
+  stackprof (0.2.28) sha256=4ec2ace02f386012b40ca20ef80c030ad711831f59511da12e83b34efb0f9a04
   standard (1.57.0) sha256=4a65ea92421fbaf77fb54da91e16093cf79b335b8f62c35aaa3dd714c8592858
   standard-custom (1.0.2) sha256=424adc84179a074f1a2a309bb9cf7cd6bfdb2b6541f20c6bf9436c0ba22a652b
   standard-performance (1.9.0) sha256=49483d31be448292951d80e5e67cdcb576c2502103c7b40aec6f1b6e9c88e3f2
