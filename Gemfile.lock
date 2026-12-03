@@ -168,7 +168,7 @@ GEM
       kettle-ndjson (~> 0.1, >= 0.1.24)
       prism (>= 1.3)
       version_gem (~> 1.1, >= 1.1.17)
-    kettle-dev (3.1.38)
+    kettle-dev (3.1.39)
       emoji_regex (>= 15.0)
       kettle-gha-pins (~> 0.3, >= 0.3.22)
       kettle-ndjson (~> 0.1, >= 0.1.25)
@@ -631,7 +631,7 @@ DEPENDENCIES
   gitmoji-regex (~> 2.0, >= 2.0.17)
   irb (~> 1.17)
   kettle-changelog (~> 1.0, >= 1.0.24)
-  kettle-dev (~> 3.1, >= 3.1.38)
+  kettle-dev (~> 3.1, >= 3.1.39)
   kettle-family (~> 1.3, >= 1.3.59)
   kettle-soup-cover!
   kettle-test (~> 2.0, >= 2.0.31)
@@ -720,7 +720,7 @@ CHECKSUMS
   json-merge (7.1.22) sha256=4960c013aa9612f05624456580502e596a6e5ed6c613a1edd79c16d383c1b7fe
   kettle-changelog (1.0.24) sha256=d207bfbfbdca491a21660d248d3f7cc99f681f16afb100d072de1b02d05eda11
   kettle-deps-floor (0.1.4) sha256=8ff539b448c41141ee7003c55fbb5bacdc166644adf3d96b663e6ec6ea7690cf
-  kettle-dev (3.1.38) sha256=61be7a9578fbd33c7bbb84bad902260314a13cfb6d74fa87e5853fe01a99378f
+  kettle-dev (3.1.39) sha256=2512a2c9d57769d7d5acae5f1dcf0a5aeabf25be4925e450232fb25e26182eca
   kettle-family (1.3.59) sha256=0c846699dfff2a39a8597ee0e85154c170f90ad4a68ada9391fd87d940bd6807
   kettle-gha-pins (0.3.22) sha256=5ea0e34419c6da8b277ee44acc19afbe06ea64a56cfec8945fc7346f57bc7cf2
   kettle-jem (7.1.45) sha256=3a2cb248e30eca696912115ec7bb9f91a8ad6438219056c058042c652172ddae
