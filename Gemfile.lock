@@ -158,9 +158,9 @@ GEM
       ast-merge (= 7.1.22)
       tree_haver (= 7.1.22)
       version_gem (~> 1.1, >= 1.1.17)
-    kettle-changelog (1.0.23)
+    kettle-changelog (1.0.24)
       ast-crispr-markdown-markly (~> 7.1, >= 7.1.1)
-      kettle-dev (~> 3.1, >= 3.1.35)
+      kettle-dev (~> 3.1, >= 3.1.38)
       version_gem (~> 1.1, >= 1.1.17)
     kettle-deps-floor (0.1.4)
       kettle-changelog (~> 1.0, >= 1.0.22)
@@ -168,7 +168,7 @@ GEM
       kettle-ndjson (~> 0.1, >= 0.1.24)
       prism (>= 1.3)
       version_gem (~> 1.1, >= 1.1.17)
-    kettle-dev (3.1.36)
+    kettle-dev (3.1.38)
       emoji_regex (>= 15.0)
       kettle-gha-pins (~> 0.3, >= 0.3.22)
       kettle-ndjson (~> 0.1, >= 0.1.25)
@@ -177,7 +177,7 @@ GEM
       ruby-progressbar (~> 1.13)
       tty-progressbar (~> 0.18)
       version_gem (~> 1.1, >= 1.1.17)
-    kettle-family (1.3.57)
+    kettle-family (1.3.59)
       ast-crispr (~> 7.1, >= 7.1.11)
       ast-crispr-ruby-prism (~> 7.1, >= 7.1.10)
       ast-crispr-toml (~> 7.1, >= 7.1.11)
@@ -185,7 +185,7 @@ GEM
       command_kit-completion (~> 0.1)
       kettle-changelog (~> 1.0, >= 1.0.23)
       kettle-deps-floor (~> 0.1, >= 0.1.4)
-      kettle-dev (~> 3.1, >= 3.1.36)
+      kettle-dev (~> 3.1, >= 3.1.38)
       kettle-gha-pins (~> 0.3, >= 0.3.22)
       kettle-jem (~> 7.1, >= 7.1.28)
       kettle-ndjson (~> 0.1, >= 0.1.25)
@@ -488,7 +488,7 @@ GEM
       simplecov (>= 0.4.1)
     simplecov_lcov_formatter (0.9.0)
       simplecov (>= 0.18)
-    sorbet-runtime (0.6.13734)
+    sorbet-runtime (0.6.13739)
     standard (1.57.0)
       language_server-protocol (~> 3.17.0.2)
       lint_roller (~> 1.0)
@@ -518,7 +518,7 @@ GEM
     stringio (3.2.0)
     strings-ansi (0.2.0)
     strscan (3.1.8)
-    structuredmerge-core (0.3.0)
+    structuredmerge-core (0.4.0)
       rb_sys (>= 0.9.130, < 0.10)
       sorbet-runtime (~> 0.6)
       version_gem (~> 1.1, >= 1.1.17)
@@ -546,16 +546,16 @@ GEM
       structuredmerge-core (~> 0.3)
       tree_sitter_language_pack (>= 1.17.0, < 2.0)
       version_gem (~> 1.1, >= 1.1.17)
-    tree_sitter_language_pack (1.28.0)
+    tree_sitter_language_pack (1.29.0)
       rb_sys (>= 0.9.130, < 0.10)
       sorbet-runtime (~> 0.6)
-    tree_sitter_language_pack (1.28.0-aarch64-linux)
+    tree_sitter_language_pack (1.29.0-aarch64-linux)
       sorbet-runtime (~> 0.6)
-    tree_sitter_language_pack (1.28.0-arm64-darwin)
+    tree_sitter_language_pack (1.29.0-arm64-darwin)
       sorbet-runtime (~> 0.6)
-    tree_sitter_language_pack (1.28.0-x86_64-darwin)
+    tree_sitter_language_pack (1.29.0-x86_64-darwin)
       sorbet-runtime (~> 0.6)
-    tree_sitter_language_pack (1.28.0-x86_64-linux)
+    tree_sitter_language_pack (1.29.0-x86_64-linux)
       sorbet-runtime (~> 0.6)
     tsort (0.2.0)
     tty-cursor (0.7.1)
@@ -718,10 +718,10 @@ CHECKSUMS
   irb (1.19.0) sha256=55ee56acbdd6c9fe06a2e6909f46a24e5c41f45f16906bab04e8049cf46f1d27
   json (3.2.0) sha256=4a4e222a9ee6ffb296ab3171b6b39d85fec83afc4e7b57eee17edf68c74aec87
   json-merge (7.1.22) sha256=4960c013aa9612f05624456580502e596a6e5ed6c613a1edd79c16d383c1b7fe
-  kettle-changelog (1.0.23) sha256=174ae6739a47f709387534eda3d6a8b9a538fb2ec116dda20a4e06fcceba76ff
+  kettle-changelog (1.0.24) sha256=d207bfbfbdca491a21660d248d3f7cc99f681f16afb100d072de1b02d05eda11
   kettle-deps-floor (0.1.4) sha256=8ff539b448c41141ee7003c55fbb5bacdc166644adf3d96b663e6ec6ea7690cf
-  kettle-dev (3.1.36) sha256=1d72a6ff357755c8b74f2959436fbafd6c984a796d82ea4dcd7209627d6c0673
-  kettle-family (1.3.57) sha256=5620caad662d734e9fb7a7a131d16d64ab121c0eab4a006d494138c26f75d0ac
+  kettle-dev (3.1.38) sha256=61be7a9578fbd33c7bbb84bad902260314a13cfb6d74fa87e5853fe01a99378f
+  kettle-family (1.3.59) sha256=0c846699dfff2a39a8597ee0e85154c170f90ad4a68ada9391fd87d940bd6807
   kettle-gha-pins (0.3.22) sha256=5ea0e34419c6da8b277ee44acc19afbe06ea64a56cfec8945fc7346f57bc7cf2
   kettle-jem (7.1.45) sha256=3a2cb248e30eca696912115ec7bb9f91a8ad6438219056c058042c652172ddae
   kettle-ndjson (0.1.25) sha256=a5dd239c1f4e1a5ddcf80ff9b09d6b6dd24d3df51461cfb0bca0b28080dbdff4
@@ -817,7 +817,7 @@ CHECKSUMS
   simplecov-console (0.9.5) sha256=b1108bcfff5f210143e2b8301698c367b01586f20d25a73e95475a5df6fc6ff6
   simplecov-rcov (0.3.7) sha256=372f50bf6df6b6350b7d0c840f2f8bdabe021861a43c26877b747c9ac96139fc
   simplecov_lcov_formatter (0.9.0) sha256=4c1839bb31dcf7a8f7a6474c94ed228aa03b994e9dd5e1965e58b4121b049bed
-  sorbet-runtime (0.6.13734) sha256=7490038d5d1b4af9f6adaf9db01025cba655c828ba4965db98baa527ae1d4171
+  sorbet-runtime (0.6.13739) sha256=c64283abe2d43dee22576369f3709ab7dbdced29cf892724a07dd9ed2c980b2b
   standard (1.57.0) sha256=4a65ea92421fbaf77fb54da91e16093cf79b335b8f62c35aaa3dd714c8592858
   standard-custom (1.0.2) sha256=424adc84179a074f1a2a309bb9cf7cd6bfdb2b6541f20c6bf9436c0ba22a652b
   standard-performance (1.9.0) sha256=49483d31be448292951d80e5e67cdcb576c2502103c7b40aec6f1b6e9c88e3f2
@@ -827,7 +827,7 @@ CHECKSUMS
   stringio (3.2.0) sha256=c37cb2e58b4ffbd33fe5cd948c05934af997b36e0b6ca6fdf43afa234cf222e1
   strings-ansi (0.2.0) sha256=90262d760ea4a94cc2ae8d58205277a343409c288cbe7c29416b1826bd511c88
   strscan (3.1.8) sha256=aae2db611a225559f21ffbb71765c9a4e60fd262534a9ea84f4f11c7f32f679e
-  structuredmerge-core (0.3.0) sha256=3f6d8f58a001c7bb1dcacba0a6c5a094ff605158e283c29e5c581ac9b3a006e2
+  structuredmerge-core (0.4.0) sha256=22db2b3ac4f220f4b79fb1ca01ffc3ce9ee88bcaf8bb9da349b0f45db633d918
   terminal-table (4.1.0) sha256=420b206116f1c8c68719814100ed760c57c61e12ae250f973a904b55f45c3266
   thor (1.5.0) sha256=e3a9e55fe857e44859ce104a84675ab6e8cd59c650a49106a05f55f136425e73
   timecop (0.9.11) sha256=41284dc6e5041f2184f781ace766f942108c842f8d8c1386a26e6343decc7542
@@ -836,11 +836,11 @@ CHECKSUMS
   toml-merge (7.1.22) sha256=1355edfc457b2ea684f52cfb2c42af2b622c28fdc3e40f4b38a874b60d3f66dc
   toml-rb (4.2.2) sha256=b41cf36117bafab84c72017697ab49fe49a065e2bcfa6dffb704389fb7b0a60a
   tree_haver (7.1.22) sha256=3a0a352b2a742338bb9d61e8c9391f7c9756e2659b950c2b4acb1b160c3283d8
-  tree_sitter_language_pack (1.28.0) sha256=bc075cb1fe2fe88819d0f3a7d69464b8485e12217312a7b2f341e7d22c12f908
-  tree_sitter_language_pack (1.28.0-aarch64-linux) sha256=ab79f7cdff4a35ce3958026dafe7cd90e48ec786b721f13dec348279b5d8ffa8
-  tree_sitter_language_pack (1.28.0-arm64-darwin) sha256=17c545eb64bed34520d20f90667a64ee6fe3a80272839decd81ca6dfa133a56e
-  tree_sitter_language_pack (1.28.0-x86_64-darwin) sha256=f6b51769450ae83731ddb1da00d57a84ccc9978af613ee1538bdcba03365d768
-  tree_sitter_language_pack (1.28.0-x86_64-linux) sha256=a97fbdb098f8b064989bbce626c025b7b1f177d6978a8c27dcbe050ffe390ca5
+  tree_sitter_language_pack (1.29.0) sha256=eea695043aab25405e0ebe713610f8500c038c314c0db50d04b18d00e0ef2027
+  tree_sitter_language_pack (1.29.0-aarch64-linux) sha256=140a8ffd8ea3538cfe203831919698304b587ab8b4754a43e6cb6afe0ca2c2fe
+  tree_sitter_language_pack (1.29.0-arm64-darwin) sha256=db7cda1aa59db68de965c74653ec1b244e90a5e54e488265612d81684eb76091
+  tree_sitter_language_pack (1.29.0-x86_64-darwin) sha256=7e7e5872c01d831a1c9619f97c590025fce590eee3997521783e465ac8a8f2f0
+  tree_sitter_language_pack (1.29.0-x86_64-linux) sha256=d80216dcb08a155b4f26729a2f82b5f7afef7203208ebe78db6f8cb818ab4232
   tsort (0.2.0) sha256=9650a793f6859a43b6641671278f79cfead60ac714148aabe4e3f0060480089f
   tty-cursor (0.7.1) sha256=79534185e6a777888d88628b14b6a1fdf5154a603f285f80b1753e1908e0bf48
   tty-progressbar (0.18.3) sha256=6cbb4260e55e74a9180d502143eb6a467d2c8e51bf5f3c9509fb5cacc3d4a5f6
