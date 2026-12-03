@@ -22,13 +22,13 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 24 project files since the last release:
+- [kc] kettle-jem/template: updated 26 project files since the last release:
   - code and tests (1)
   - configuration (1)
   - dependencies (8)
   - documentation (3)
   - other (7)
-  - workflows (4)
+  - workflows (6)
 
 - kettle-jem-template-20261203-002 - Updated `CODE_OF_CONDUCT.md` and README
   badges from Contributor Covenant 2.1 to Contributor Covenant 3.0.
@@ -38,6 +38,10 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261203-006 - Trimmed generated `AGENTS.md` to ~4k
   characters by removing duplicate sections, a hardcoded local path, and
   IDE-specific tool names.
+
+- kettle-jem-template-20261203-007 - Split non-Linux CI lanes (macOS and
+  Windows) out of `.github/workflows/current.yml` into `.github/workflows/platforms.yml`
+  (with `fail-fast: false`) so macOS runner starvation does not turn the Current MRI badge red.
 
 ### Deprecated
 
