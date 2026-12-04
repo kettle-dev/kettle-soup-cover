@@ -70,7 +70,7 @@ and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semant
 and <a href="https://tom.preston-werner.com/2022/05/23/major-version-numbers-are-not-sacred.html">yes</a>, platform and engine support are part of the <a href="https://github.com/semver/semver/issues/716#issuecomment-869336139">public API</a>.<br>
 Please file a bug if you notice a violation of semantic versioning.</p>
 
-<h2 id="unreleased"><a href="https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.18...HEAD">Unreleased</a></h2>
+<h2 id="unreleased"><a href="https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.19...HEAD">Unreleased</a></h2>
 
 <h3 id="added">Added</h3>
 
@@ -84,6 +84,62 @@ Please file a bug if you notice a violation of semantic versioning.</p>
 
 <h3 id="security">Security</h3>
 
+<h2 id="3019---2026-12-04">
+<a href="https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.18...v3.0.19">3.0.19</a> - 2026-12-04</h2>
+
+<ul>
+  <li>TAG: <a href="https://github.com/kettle-dev/kettle-soup-cover/releases/tag/v3.0.19">v3.0.19</a>
+</li>
+  <li>COVERAGE: 99.67% – 303/304 lines in 13 files</li>
+  <li>BRANCH COVERAGE: 91.11% – 82/90 branches in 13 files</li>
+  <li>20.99% documented</li>
+</ul>
+
+<h3 id="added-1">Added</h3>
+
+<ul>
+  <li>kettle-jem-template-20261025-001 - Duel performance regression guards: the<br>
+Perf workflow compares each pull request, each push to main, and, on a<br>
+schedule, the last release, and <code>rake duel</code> compares local changes, with<br>
+the benchmarks in <code>duel/</code>.</li>
+</ul>
+
+<h3 id="changed-1">Changed</h3>
+
+<ul>
+  <li>[kc] kettle-jem/template: updated 33 project files since the last release:
+    <ul>
+      <li>code and tests (1)</li>
+      <li>configuration (1)</li>
+      <li>dependencies (11)</li>
+      <li>documentation (3)</li>
+      <li>other (9)</li>
+      <li>workflows (8)</li>
+    </ul>
+  </li>
+  <li>kettle-jem-template-20261203-002 - Updated <code>CODE_OF_CONDUCT.md</code> and README<br>
+badges from Contributor Covenant 2.1 to Contributor Covenant 3.0.</li>
+  <li>kettle-jem-template-20261203-004 - Development Gemfiles now pass<br>
+<code>relative_paths: true</code> to <code>nomono</code> (<code>&gt;= 1.1.20</code>) so sibling <code>Gemfile.lock</code><br>
+PATH remotes stay relative and checkout-independent.</li>
+  <li>
+    <p>kettle-jem-template-20261203-006 - Trimmed generated <code>AGENTS.md</code> to ~4k<br>
+characters by removing duplicate sections, a hardcoded local path, and<br>
+IDE-specific tool names.</p>
+  </li>
+  <li>kettle-jem-template-20261203-007 - Split non-Linux CI lanes (macOS and<br>
+Windows) out of <code>.github/workflows/current.yml</code> into <code>.github/workflows/platforms.yml</code><br>
+(with <code>fail-fast: false</code>) so macOS runner starvation does not turn the Current MRI badge red.</li>
+</ul>
+
+<h3 id="removed-1">Removed</h3>
+
+<ul>
+  <li>kettle-jem-template-20261203-005 - Removed retired Tidelift funding links<br>
+and badges; <code>SECURITY.md</code> now directs vulnerability reports to GitHub Private<br>
+Vulnerability Reporting.</li>
+</ul>
+
 <h2 id="3018---2026-11-27">
 <a href="https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.17...v3.0.18">3.0.18</a> - 2026-11-27</h2>
 
@@ -95,7 +151,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>20.99% documented</li>
 </ul>
 
-<h3 id="changed-1">Changed</h3>
+<h3 id="changed-2">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 5 project files since the last release:
@@ -123,7 +179,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>20.99% documented</li>
 </ul>
 
-<h3 id="changed-2">Changed</h3>
+<h3 id="changed-3">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 16 project files since the last release:
@@ -158,7 +214,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>20.99% documented</li>
 </ul>
 
-<h3 id="changed-3">Changed</h3>
+<h3 id="changed-4">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 5 project files:
@@ -188,7 +244,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>20.99% documented</li>
 </ul>
 
-<h3 id="added-1">Added</h3>
+<h3 id="added-2">Added</h3>
 
 <ul>
   <li>
@@ -197,7 +253,7 @@ method coverage (and eval coverage where supported) and requiring 100% line, bra
 and method coverage when hard minimum enforcement is on.</li>
 </ul>
 
-<h3 id="changed-4">Changed</h3>
+<h3 id="changed-5">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 9 project files:
@@ -246,7 +302,7 @@ them after collation.</p>
   <li>20.00% documented</li>
 </ul>
 
-<h3 id="changed-5">Changed</h3>
+<h3 id="changed-6">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 19 project files:
@@ -275,7 +331,7 @@ them after collation.</p>
   <li>20.00% documented</li>
 </ul>
 
-<h3 id="changed-6">Changed</h3>
+<h3 id="changed-7">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 7 project files:
@@ -304,7 +360,7 @@ them after collation.</p>
   <li>20.00% documented</li>
 </ul>
 
-<h3 id="changed-7">Changed</h3>
+<h3 id="changed-8">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 12 project files:
@@ -333,7 +389,7 @@ them after collation.</p>
   <li>20.00% documented</li>
 </ul>
 
-<h3 id="added-2">Added</h3>
+<h3 id="added-3">Added</h3>
 
 <ul>
   <li>kettle-jem-template-20260913-001 - Templating now also surfaces a review<br>
@@ -344,7 +400,7 @@ dependency doesn’t support one or more of this project’s declared<br>
 engine support needs.</li>
 </ul>
 
-<h3 id="changed-8">Changed</h3>
+<h3 id="changed-9">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 14 project files:
@@ -374,7 +430,7 @@ engine support needs.</li>
   <li>20.00% documented</li>
 </ul>
 
-<h3 id="changed-9">Changed</h3>
+<h3 id="changed-10">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 12 project files:
@@ -423,7 +479,7 @@ preserving comments and trailing commas during template updates.</li>
   <li>20.00% documented</li>
 </ul>
 
-<h3 id="changed-10">Changed</h3>
+<h3 id="changed-11">Changed</h3>
 
 <ul>
   <li>kettle-jem-template-20260801-001 - Generated README gem dashboard links now<br>
@@ -455,7 +511,7 @@ matching Galtzo-hosted asset exists.</li>
   <li>20.00% documented</li>
 </ul>
 
-<h3 id="added-3">Added</h3>
+<h3 id="added-4">Added</h3>
 
 <h3 id="fixed-5">Fixed</h3>
 
@@ -489,7 +545,7 @@ even when the gemspec is loaded from another working directory.</li>
   <li>20.00% documented</li>
 </ul>
 
-<h3 id="added-4">Added</h3>
+<h3 id="added-5">Added</h3>
 
 <ul>
   <li>
@@ -503,7 +559,7 @@ RSpec helpers provided by <code>kettle-test</code>.</p>
   </li>
 </ul>
 
-<h3 id="changed-11">Changed</h3>
+<h3 id="changed-12">Changed</h3>
 
 <ul>
   <li>The <code>kettle-soup-cover</code> executable startup header is now shown only when<br>
@@ -550,7 +606,7 @@ installs are not reported as project lint debt.</li>
   <li>16.90% documented</li>
 </ul>
 
-<h3 id="changed-12">Changed</h3>
+<h3 id="changed-13">Changed</h3>
 
 <ul>
   <li>
@@ -590,7 +646,7 @@ one <code>turbo_tests2</code> run.</p>
   <li>16.18% documented</li>
 </ul>
 
-<h3 id="changed-13">Changed</h3>
+<h3 id="changed-14">Changed</h3>
 
 <ul>
   <li>kettle-jem-template-20260720-002 - Generated development Gemfiles now use the<br>
@@ -612,7 +668,7 @@ now include a RubyForum help badge.</li>
   <li>16.18% documented</li>
 </ul>
 
-<h3 id="changed-14">Changed</h3>
+<h3 id="changed-15">Changed</h3>
 
 <ul>
   <li>Restored <code>kettle-wash</code> as a runtime dependency because the shipped<br>
@@ -630,14 +686,14 @@ now include a RubyForum help badge.</li>
   <li>16.18% documented</li>
 </ul>
 
-<h3 id="added-5">Added</h3>
+<h3 id="added-6">Added</h3>
 
 <ul>
   <li>Added <code>Kettle::Soup::Cover::Constants::WASHED_CONSTANTS</code> as the contract used<br>
 by the spec harness to validate constant reload behavior.</li>
 </ul>
 
-<h3 id="changed-15">Changed</h3>
+<h3 id="changed-16">Changed</h3>
 
 <ul>
   <li>
@@ -695,7 +751,7 @@ cleanup, preventing post-suite collation failures after specs reload constants.<
   <li>16.22% documented</li>
 </ul>
 
-<h3 id="changed-16">Changed</h3>
+<h3 id="changed-17">Changed</h3>
 
 <ul>
   <li>
@@ -732,7 +788,7 @@ require <code>kettle/soup/cover/version_gem</code> for the optional<br>
   <li>16.22% documented</li>
 </ul>
 
-<h3 id="changed-17">Changed</h3>
+<h3 id="changed-18">Changed</h3>
 
 <ul>
   <li>Updated to latest kettle-jem template
@@ -754,7 +810,7 @@ require <code>kettle/soup/cover/version_gem</code> for the optional<br>
   <li>16.22% documented</li>
 </ul>
 
-<h3 id="removed-1">Removed</h3>
+<h3 id="removed-2">Removed</h3>
 
 <ul>
   <li>Removed the <code>simplecov_json_formatter</code> dependency because SimpleCov v1<br>
@@ -798,13 +854,13 @@ formatter flow.</li>
   <li>16.44% documented</li>
 </ul>
 
-<h3 id="added-6">Added</h3>
+<h3 id="added-7">Added</h3>
 
 <ul>
   <li>Added support for JRuby 10.1 and TruffleRuby 34.0.</li>
 </ul>
 
-<h3 id="changed-18">Changed</h3>
+<h3 id="changed-19">Changed</h3>
 
 <ul>
   <li>Retemplated project metadata and CI/development automation with <code>kettle-jem</code> v7.0.0.</li>
@@ -829,7 +885,7 @@ triggers to run on the release branch.</li>
   <li>16.44% documented</li>
 </ul>
 
-<h3 id="changed-19">Changed</h3>
+<h3 id="changed-20">Changed</h3>
 
 <ul>
   <li>Upgrade to simplecov v1.0.pre</li>
@@ -857,7 +913,7 @@ triggers to run on the release branch.</li>
   <li>16.44% documented</li>
 </ul>
 
-<h3 id="changed-20">Changed</h3>
+<h3 id="changed-21">Changed</h3>
 
 <ul>
   <li>Retemplated development tooling for <code>kettle-dev</code> 2.2.3.</li>
@@ -903,7 +959,7 @@ processes so only the parent collation process publishes coverage reports.</li>
   <li>16.67% documented</li>
 </ul>
 
-<h3 id="changed-21">Changed</h3>
+<h3 id="changed-22">Changed</h3>
 
 <ul>
   <li>Raised direct runtime, development, style, and documentation dependency floors<br>
@@ -968,7 +1024,7 @@ across Ruby engines.</li>
   <li>18.46% documented</li>
 </ul>
 
-<h3 id="added-7">Added</h3>
+<h3 id="added-8">Added</h3>
 
 <ul>
   <li>
@@ -988,7 +1044,7 @@ parallel workers write coverage under per-worker directories and the cleanup<br>
 hook can collate the resultsets.</li>
 </ul>
 
-<h3 id="changed-22">Changed</h3>
+<h3 id="changed-23">Changed</h3>
 
 <ul>
   <li>Updated documentation on hostile takeover of RubyGems
@@ -1017,7 +1073,7 @@ not fail before merged coverage is available.</li>
   <li>15.56% documented</li>
 </ul>
 
-<h3 id="added-8">Added</h3>
+<h3 id="added-9">Added</h3>
 
 <ul>
   <li>Added regression tests for <code>MIN_COVERAGE_HARD</code> behavior</li>
@@ -1047,7 +1103,7 @@ not fail before merged coverage is available.</li>
   <li>15.56% documented</li>
 </ul>
 
-<h3 id="added-9">Added</h3>
+<h3 id="added-10">Added</h3>
 
 <ul>
   <li>When <code>ENV["MAX_ROWS"] == "0"</code>, explicitly, skip simplecov-console TTY output.</li>
@@ -1062,7 +1118,7 @@ not fail before merged coverage is available.</li>
   </li>
 </ul>
 
-<h3 id="changed-23">Changed</h3>
+<h3 id="changed-24">Changed</h3>
 
 <ul>
   <li>
@@ -1106,7 +1162,7 @@ Rake::Task[:backend_matrix_specs].enhance([:set_matrix_command_name])
   <li>11.11% documented</li>
 </ul>
 
-<h3 id="added-10">Added</h3>
+<h3 id="added-11">Added</h3>
 
 <ul>
   <li>Add GitHub Pages site to badge info table</li>
@@ -1119,7 +1175,7 @@ Rake::Task[:backend_matrix_specs].enhance([:set_matrix_command_name])
   <li>Auto-assign issues in the GitHub issue tracker</li>
 </ul>
 
-<h3 id="changed-24">Changed</h3>
+<h3 id="changed-25">Changed</h3>
 
 <ul>
   <li>Updated <code>spec.homepage_uri</code> in gemspec to GitHub Pages YARD documentation site</li>
@@ -1145,7 +1201,7 @@ Rake::Task[:backend_matrix_specs].enhance([:set_matrix_command_name])
   <li>11.11% documented</li>
 </ul>
 
-<h3 id="added-11">Added</h3>
+<h3 id="added-12">Added</h3>
 
 <ul>
   <li>YARD config, GFM compatible with relative file links</li>
@@ -1156,7 +1212,7 @@ Rake::Task[:backend_matrix_specs].enhance([:set_matrix_command_name])
   </li>
 </ul>
 
-<h3 id="changed-25">Changed</h3>
+<h3 id="changed-26">Changed</h3>
 
 <ul>
   <li>Updated <code>spec.homepage_uri</code> in gemspec to GitHub Pages YARD documentation site</li>
@@ -1171,13 +1227,13 @@ Rake::Task[:backend_matrix_specs].enhance([:set_matrix_command_name])
   <li>11.11% documented</li>
 </ul>
 
-<h3 id="added-12">Added</h3>
+<h3 id="added-13">Added</h3>
 
 <ul>
   <li>Link to discussions on GitHub</li>
 </ul>
 
-<h3 id="changed-26">Changed</h3>
+<h3 id="changed-27">Changed</h3>
 
 <ul>
   <li>Fixed <code>spec.homepage</code> and <code>spec.source_code_uri</code> in gemspec</li>
@@ -1192,7 +1248,7 @@ Rake::Task[:backend_matrix_specs].enhance([:set_matrix_command_name])
   <li>11.11% documented</li>
 </ul>
 
-<h3 id="added-13">Added</h3>
+<h3 id="added-14">Added</h3>
 
 <ul>
   <li>Document usage with minitest</li>
@@ -1202,7 +1258,7 @@ Rake::Task[:backend_matrix_specs].enhance([:set_matrix_command_name])
   <li>Link to Discord</li>
 </ul>
 
-<h3 id="changed-27">Changed</h3>
+<h3 id="changed-28">Changed</h3>
 
 <ul>
   <li>Gem build: Don’t check for cert if SKIP_GEM_SIGNING is set
@@ -1223,7 +1279,7 @@ Rake::Task[:backend_matrix_specs].enhance([:set_matrix_command_name])
   <li>11.11% documented</li>
 </ul>
 
-<h3 id="added-14">Added</h3>
+<h3 id="added-15">Added</h3>
 
 <ul>
   <li>Support for linux, and other OSes, in <code>coverage</code> rake task
@@ -1242,7 +1298,7 @@ Rake::Task[:backend_matrix_specs].enhance([:set_matrix_command_name])
   <li>Test coverage increased from 25 =&gt; 50 for branches</li>
 </ul>
 
-<h3 id="changed-28">Changed</h3>
+<h3 id="changed-29">Changed</h3>
 
 <ul>
   <li>Refactored internals in ways that should not affect public APIs
@@ -1273,7 +1329,7 @@ Rake::Task[:backend_matrix_specs].enhance([:set_matrix_command_name])
 <h2 id="105---2025-04-03">
 <a href="https://gitlab.com/kettle-dev/kettle-soup-cover/-/compare/v1.0.4...v1.0.5">1.0.5</a> - 2025-04-03</h2>
 
-<h3 id="added-15">Added</h3>
+<h3 id="added-16">Added</h3>
 
 <ul>
   <li>Documentation</li>
@@ -1282,7 +1338,7 @@ Rake::Task[:backend_matrix_specs].enhance([:set_matrix_command_name])
   <li>Added Ruby 3.3, 3.4 to CI</li>
 </ul>
 
-<h3 id="changed-29">Changed</h3>
+<h3 id="changed-30">Changed</h3>
 
 <ul>
   <li>Update to Contributor Covenant 2.1</li>
@@ -1304,13 +1360,13 @@ Rake::Task[:backend_matrix_specs].enhance([:set_matrix_command_name])
 <h2 id="104---2024-06-11">
 <a href="https://gitlab.com/kettle-dev/kettle-soup-cover/-/compare/v1.0.3...v1.0.4">1.0.4</a> - 2024-06-11</h2>
 
-<h3 id="added-16">Added</h3>
+<h3 id="added-17">Added</h3>
 
 <ul>
   <li>Documentation</li>
 </ul>
 
-<h3 id="changed-30">Changed</h3>
+<h3 id="changed-31">Changed</h3>
 
 <ul>
   <li>
@@ -1320,7 +1376,7 @@ Rake::Task[:backend_matrix_specs].enhance([:set_matrix_command_name])
 <h2 id="103---2024-05-23">
 <a href="https://gitlab.com/kettle-dev/kettle-soup-cover/-/compare/v1.0.2...v1.0.3">1.0.3</a> - 2024-05-23</h2>
 
-<h3 id="added-17">Added</h3>
+<h3 id="added-18">Added</h3>
 
 <ul>
   <li>Documentation</li>
@@ -1360,7 +1416,7 @@ Rake::Task[:backend_matrix_specs].enhance([:set_matrix_command_name])
 <h2 id="100---2023-10-19">
 <a href="https://gitlab.com/kettle-dev/kettle-soup-cover/-/compare/v0.1.0...v1.0.0">1.0.0</a> - 2023-10-19</h2>
 
-<h3 id="added-18">Added</h3>
+<h3 id="added-19">Added</h3>
 
 <ul>
   <li>✨ <code>Regexp.escape</code> the <code>FILTER_DIRS</code> to allow for paths to be excluded from coverage
@@ -1407,7 +1463,7 @@ to normalize handling of this common logical need in other libraries.</li>
   <li>More and better documentation</li>
 </ul>
 
-<h3 id="changed-31">Changed</h3>
+<h3 id="changed-32">Changed</h3>
 
 <ul>
   <li>This gem no longer does <code>require "simplecov"</code>

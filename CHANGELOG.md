@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [3.0.19] - 2026-12-04
+
+- TAG: [v3.0.19][3.0.19t]
+- COVERAGE: 99.67% -- 303/304 lines in 13 files
+- BRANCH COVERAGE: 91.11% -- 82/90 branches in 13 files
+- 20.99% documented
+
+### Added
+
 - kettle-jem-template-20261025-001 - Duel performance regression guards: the
   Perf workflow compares each pull request, each push to main, and, on a
   schedule, the last release, and `rake duel` compares local changes, with
@@ -48,17 +67,11 @@ Please file a bug if you notice a violation of semantic versioning.
   Windows) out of `.github/workflows/current.yml` into `.github/workflows/platforms.yml`
   (with `fail-fast: false`) so macOS runner starvation does not turn the Current MRI badge red.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [3.0.18] - 2026-11-27
 
@@ -954,7 +967,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Initial release
 
-[Unreleased]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.18...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.19...HEAD
+[3.0.19]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.18...v3.0.19
+[3.0.19t]: https://github.com/kettle-dev/kettle-soup-cover/releases/tag/v3.0.19
 [3.0.18]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.17...v3.0.18
 [3.0.18t]: https://github.com/kettle-dev/kettle-soup-cover/releases/tag/v3.0.18
 [3.0.17]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.16...v3.0.17
