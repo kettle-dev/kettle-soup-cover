@@ -180,7 +180,7 @@ GEM
       ruby-progressbar (~> 1.13)
       tty-progressbar (~> 0.18)
       version_gem (~> 1.1, >= 1.1.17)
-    kettle-family (1.3.60)
+    kettle-family (1.3.61)
       ast-crispr (~> 7.1, >= 7.1.11)
       ast-crispr-ruby-prism (~> 7.1, >= 7.1.10)
       ast-crispr-toml (~> 7.1, >= 7.1.11)
@@ -534,7 +534,7 @@ GEM
       delegate (~> 0.1)
       rspec (~> 3.0)
       timecop (>= 0.7, < 1)
-    token-resolver (2.0.18)
+    token-resolver (2.0.19)
       parslet (~> 2.0)
       version_gem (~> 1.1, >= 1.1.17)
     toml-merge (7.1.22)
@@ -729,7 +729,7 @@ CHECKSUMS
   kettle-changelog (1.0.24) sha256=d207bfbfbdca491a21660d248d3f7cc99f681f16afb100d072de1b02d05eda11
   kettle-deps-floor (0.1.4) sha256=8ff539b448c41141ee7003c55fbb5bacdc166644adf3d96b663e6ec6ea7690cf
   kettle-dev (3.1.39) sha256=2512a2c9d57769d7d5acae5f1dcf0a5aeabf25be4925e450232fb25e26182eca
-  kettle-family (1.3.60) sha256=7c054caa3a1d1705a9f2a88e57b0d9d84918375421237823d236192696e3eddf
+  kettle-family (1.3.61) sha256=7733518d9c51b35c8aeb17e52d2c7285fe62e0048fae179d8b678ac710c981b5
   kettle-gha-pins (0.3.22) sha256=5ea0e34419c6da8b277ee44acc19afbe06ea64a56cfec8945fc7346f57bc7cf2
   kettle-jem (7.1.45) sha256=3a2cb248e30eca696912115ec7bb9f91a8ad6438219056c058042c652172ddae
   kettle-ndjson (0.1.26) sha256=2cec6c4ca2c4b9ee1e6b893f8c4a9a47d70354b6b78d0e8076465e295a39e6dc
@@ -841,7 +841,7 @@ CHECKSUMS
   thor (1.5.0) sha256=e3a9e55fe857e44859ce104a84675ab6e8cd59c650a49106a05f55f136425e73
   timecop (0.9.11) sha256=41284dc6e5041f2184f781ace766f942108c842f8d8c1386a26e6343decc7542
   timecop-rspec (1.0.3) sha256=005f14841bb606dcaefb060e321b5388e2e59537742bee8b3a9a9a40e598fab9
-  token-resolver (2.0.18) sha256=906794fbad8951746398c70d8d072b0960698c37473e1993afdf5c3aa77138e0
+  token-resolver (2.0.19) sha256=eb81d590bb221afc344a6c1ce65717b361461cff30eb403a2b8ce8de0dad35d5
   toml-merge (7.1.22) sha256=1355edfc457b2ea684f52cfb2c42af2b622c28fdc3e40f4b38a874b60d3f66dc
   toml-rb (4.2.2) sha256=b41cf36117bafab84c72017697ab49fe49a065e2bcfa6dffb704389fb7b0a60a
   tree_haver (7.1.22) sha256=3a0a352b2a742338bb9d61e8c9391f7c9756e2659b950c2b4acb1b160c3283d8
