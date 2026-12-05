@@ -22,14 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 10 project files since the last release:
-  - code and tests (1)
-  - dependencies (8)
-  - other (1)
-
-- kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
-  convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
-
 ### Deprecated
 
 ### Removed
@@ -37,6 +29,23 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [3.0.20] - 2026-12-04
+
+- TAG: [v3.0.20][3.0.20t]
+- COVERAGE: 99.67% -- 303/304 lines in 13 files
+- BRANCH COVERAGE: 91.11% -- 82/90 branches in 13 files
+- 20.99% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 10 project files since the last release:
+  - code and tests (1)
+  - dependencies (8)
+  - other (1)
+
+- kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
+  convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
 
 ## [3.0.19] - 2026-12-04
 
@@ -975,7 +984,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Initial release
 
-[Unreleased]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.19...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.20...HEAD
+[3.0.20]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.19...v3.0.20
+[3.0.20t]: https://github.com/kettle-dev/kettle-soup-cover/releases/tag/v3.0.20
 [3.0.19]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.18...v3.0.19
 [3.0.19t]: https://github.com/kettle-dev/kettle-soup-cover/releases/tag/v3.0.19
 [3.0.18]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.17...v3.0.18
