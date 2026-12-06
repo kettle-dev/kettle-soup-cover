@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [3.0.21] - 2026-12-06
+
+- TAG: [v3.0.21][3.0.21t]
+- COVERAGE: 99.67% -- 303/304 lines in 13 files
+- BRANCH COVERAGE: 91.11% -- 82/90 branches in 13 files
+- 20.99% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 25 project files since the last release:
   - code and tests (1)
   - dependencies (9)
@@ -30,14 +47,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
-
-### Deprecated
-
-### Removed
-
-### Fixed
-
-### Security
 
 ## [3.0.20] - 2026-12-04
 
@@ -993,7 +1002,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Initial release
 
-[Unreleased]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.20...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.21...HEAD
+[3.0.21]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.20...v3.0.21
+[3.0.21t]: https://github.com/kettle-dev/kettle-soup-cover/releases/tag/v3.0.21
 [3.0.20]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.19...v3.0.20
 [3.0.20t]: https://github.com/kettle-dev/kettle-soup-cover/releases/tag/v3.0.20
 [3.0.19]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.18...v3.0.19
