@@ -24,11 +24,14 @@ direct_sibling_local =
   !direct_sibling_dev.empty? && !%w[false 0 no off].include?(direct_sibling_dev.downcase)
 direct_sibling_templating = ENV.fetch("K_JEM_TEMPLATING", "false").casecmp("true").zero?
 
+unless respond_to?(:generator_only)
+  gem "nomono", "~> 1.1", ">= 1.1.24", require: false # ruby >= 3.2.0
+end
+
 if !respond_to?(:generator_only) &&
     direct_sibling_gems.any? &&
     (direct_sibling_local ||
       ENV.fetch("K_JEM_TEMPLATING", "false").casecmp("true").zero?)
-  gem "nomono", "~> 1.1", ">= 1.1.24", require: false # ruby >= 3.2.0
   direct_sibling_dev_was_set = ENV.key?("KETTLE_DEV_DEV")
   direct_sibling_dev_original = ENV.fetch("KETTLE_DEV_DEV", nil)
   # Bootstrapping nomono here cannot rely on a plain `gem "nomono", ...` line.
