@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [3.0.23] - 2026-12-15
+
+- TAG: [v3.0.23][3.0.23t]
+- COVERAGE: 99.67% -- 303/304 lines in 13 files
+- BRANCH COVERAGE: 91.11% -- 82/90 branches in 13 files
+- 20.99% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 14 project files since the last release:
   - code and tests (1)
   - dependencies (7)
@@ -29,10 +46,6 @@ Please file a bug if you notice a violation of semantic versioning.
   - other (4)
 
 - kettle-jem-template-20261212-003 - Update the generated Discord notifier workflow to pin sarisia/actions-status-discord v1.17.0.
-
-### Deprecated
-
-### Removed
 
 ### Fixed
 
@@ -45,8 +58,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261213-001 - `.gitignore` no longer ignores the main `Gemfile.lock`: templating removes legacy `Gemfile.lock`, `/Gemfile.lock`, and `**/Gemfile.lock` rules, because the lockfile must be committed.
 
 - kettle-jem-template-20261213-002 - Direct-sibling Gemfile wiring now covers sibling gems checked out in a directory with a different name (for example the `ruby-openid` gem in `ruby-openid2/`), passing nomono a `subdirs:` map, so the family `*_DEV` variable resolves them locally.
-
-### Security
 
 ## [3.0.22] - 2026-12-12
 
@@ -1065,7 +1076,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Initial release
 
-[Unreleased]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.22...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.23...HEAD
+[3.0.23]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.22...v3.0.23
+[3.0.23t]: https://github.com/kettle-dev/kettle-soup-cover/releases/tag/v3.0.23
 [3.0.22]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.21...v3.0.22
 [3.0.22t]: https://github.com/kettle-dev/kettle-soup-cover/releases/tag/v3.0.22
 [3.0.21]: https://github.com/kettle-dev/kettle-soup-cover/compare/v3.0.20...v3.0.21
